@@ -107,7 +107,7 @@ Still missing compared with GitHub-hosted `ubuntu-24.04`, one line each:
 |---|---|---|---|
 | CPython | 3.11.17 | `Python/3.11.17/<x64\|arm64>` | `actions/setup-python` with `python-version: 3.11` (or `3.11.17`) |
 | Temurin JDK | 25.0.4.1+1 (Adoptium semver `25.0.4+101.0.LTS`) | `Java_Temurin-Hotspot_jdk/25.0.4-101.0.LTS/<x64\|arm64>`, plus `aarch64` → `arm64` | `actions/setup-java` with `distribution: temurin`, `java-version: 25` |
-| Node.js | 26.10.0 | `node/26.10.0/<x64\|arm64>` | `actions/setup-node` with `node-version: 26` (or `26.10.0`) |
+| Node.js | 26.15.1 | `node/26.15.1/<x64\|arm64>` | `actions/setup-node` with `node-version: 26` (or `26.15.1`) |
 
 Each sits at `<tool>/<version>/<arch>` with an `<arch>.complete` marker beside it, owned by `runner`. That is the
 layout `@actions/tool-cache`'s `find()` requires. A setup action whose version spec matches therefore uses the

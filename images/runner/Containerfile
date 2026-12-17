@@ -279,9 +279,9 @@ RUN case "$TARGETARCH" in \
 # Node.js from nodejs.org, laid out as setup-node's cache step leaves it (the
 # tarball with its top directory stripped). SHA-256 are from the release's
 # SHASUMS256.txt.
-ARG NODE_VERSION=26.10.0
-ARG NODE_SHA256_ARM64=7a6353f63eb3d04765004b4adf172616243e4522434635cb1d26288658b04ab5
-ARG NODE_SHA256_AMD64=ca70e9e349de048b9522abb3adc05b3bd6f43c5ffd3ec57916c7da292f59f022
+ARG NODE_VERSION=26.15.1
+ARG NODE_SHA256_ARM64=47740c479c839dec174bfffccda8207540211c4d33031759fa168472f2fa6420
+ARG NODE_SHA256_AMD64=382e7f8a496c242fcfa2063d23d7904cb5b0629a6cb059e26548f047511e41ae
 RUN case "$TARGETARCH" in \
       arm64) arch=arm64 sha=$NODE_SHA256_ARM64 ;; \
       amd64) arch=x64 sha=$NODE_SHA256_AMD64 ;; \
